@@ -1,77 +1,135 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-br">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Meu site</title>
     <style>
-        
-        body{
-            font-family: arial, sans-serif;
-            margin: 45px;
-            background-color: rgb(66, 65, 65);
-            color: white;
-        }
+      /*body {
+        background-image: url(imagens/dados.jpg);
+      }*/
+      a {
+        color: inherit;
 
-        h2, h4{border: 4px solid black;
-            color: aquamarine;
-        }
-    
-        div.um, h1{
-            color: aquamarine;
-            text-align: center;
-        }
-     
-    
-        div.um h1{
-            font-family: cursive;
-            background-color: #1e1e1e;
-            border: 2px solid black;
-            padding: 15px;
-            border-radius: 8px;
-            margin-bottom: 20px;
-         }
-         
-         p{
-            line-height: 1.6;
+      }
 
-         }
-         
+      img {
+        display: block;
+        margin: 20px auto;
+        max-width: 100%;
+        border-radius: 8px;
+      }
 
+      body {
+        font-family: arial, sans-serif;
+        margin: 45px;
+        background-color: rgb(66, 65, 65);
+        color: white;
+      }
+
+      h2, h4{
+        border: 4px solid white;
+        color: aquamarine;
+      }
+
+      div.um,
+      h1 {
+        color: aquamarine;
+        text-align: center;
+      }
+
+      div.um h1 {
+        font-family: cursive;
+        background-color: #1e1e1e;
+        border: 2px solid black;
+        padding: 15px;
+        border-radius: 8px;
+        margin-bottom: 20px;
+      }
+
+      p {
+        line-height: 1.6;
+      }
     </style>
-</head>
-<body>
+  </head>
+  <body>
     <div class="um">
-        <h1>Entendendo a estrutura de uma URL</h1>
-    </div> 
-    <h2>HTTPS://</h2>
-    <p>HTTPS (Hypertext Transfer Protocol Secure) é a versão segura do HTTP, usada para transferir dados entre um navegador e um site. Ele utiliza protocolos criptográficos (SSL/TLS) para proteger informações, como senhas e dados bancários, garantindo privacidade e integridade dos dados, sendo identificado por um cadeado no navegador.</p>
+      <h1>Entendendo a estrutura de uma URL</h1>
+      <img src="imagens/partes-de-um-dominio-728x310.png">
+    </div>
 
-    <h2>Subdomínio</h2>  
-    <p>Um subdomínio é uma extensão do seu domínio principal (ex: blog.site.com.br) usada para organizar seções distintas de um site, como blogs, lojas ou áreas de membros, sem precisar registrar um novo domínio. Ele age como um site independente, permitindo instalar sistemas diferentes, mas herda a marca do domínio principal. </p>
+    <h2>A diferença entre HTTP e HTTPS</h2>
+   
+    <p>A principal diferença entre HTTP e HTTPS é a segurança. O HTTPS (Hypertext Transfer Protocol Secure) é uma versão segura do HTTP, utilizando criptografia SSL/TLS para proteger os dados entre o navegador e o servidor. Enquanto o HTTP envia informações em texto simples (inseguro), o HTTPS protege dados sensíveis, como senhas e cartões de crédito. <a href="https://aws.amazon.com/pt/compare/the-difference-between-https-and-http/" target="_blank">Saiba mais clicando aqui</a>.</p>
+  
+
+    <h2>Subdomínio</h2>
+    
+    <p>
+      Um subdomínio é uma extensão do seu domínio principal (ex:
+      blog.site.com.br) usada para organizar seções distintas de um site, como
+      blogs, lojas ou áreas de membros, sem precisar registrar um novo domínio.
+      Ele age como um site independente, permitindo instalar sistemas
+      diferentes, mas herda a marca do domínio principal.
+    </p>
 
     <h2>Domínio</h2>
-    <p>Domínio de site é o endereço exclusivo e legível (ex: google.com) que os usuários digitam no navegador para acessar um site na internet, substituindo os complexos endereços IP numéricos. Ele é composto por um nome (marca) e uma extensão (.com, .br, .net), sendo fundamental para a identidade digital, profissionalismo e localização fácil de uma página web.</p>
+   
+    <p>
+      Domínio de site é o endereço exclusivo e legível (ex: google.com) que os
+      usuários digitam no navegador para acessar um site na internet,
+      substituindo os complexos endereços IP numéricos. Ele é composto por um
+      nome (marca) e uma extensão (.com, .br, .net), sendo fundamental para a
+      identidade digital, profissionalismo e localização fácil de uma página
+      web.
+    </p>
 
     <h2>TLD</h2>
-        
-        <p>TLD significa Top-Level Domain (Domínio de Nível Superior), conhecido popularmente como a extensão do domínio ou o final de um endereço de site (como .com, .br, .org). Ele classifica o propósito, a localização ou o proprietário do site, ocupando o nível mais alto na hierarquia do Sistema de Nomes de Domínio (DNS).</p>
 
-        <h2>E o que vem depois da barra (/)?</h2>
-        <p>Depois da barra (/) em uma URL, vem o caminho (ou path), que indica a localização específica de um recurso, página ou arquivo dentro do servidor web.</p>
+    <p>
+      TLD significa Top-Level Domain (Domínio de Nível Superior), conhecido
+      popularmente como a extensão do domínio ou o final de um endereço de site
+      (como .com, .br, .org). Ele classifica o propósito, a localização ou o
+      proprietário do site, ocupando o nível mais alto na hierarquia do Sistema
+      de Nomes de Domínio (DNS).
+    </p>
 
-<h4><strong>Aqui estão os detalhes que compõe essa parte:</strong></h4>
+    <h2>E o que vem depois da barra (/)?</h2>
+    <p>
+      Depois da barra (/) em uma URL, vem o caminho (ou path), que indica a
+      localização específica de um recurso, página ou arquivo dentro do servidor
+      web.
+    </p>
 
-<ul><li><strong>Estrutura do Caminho:</strong> Define a hierarquia da página ou arquivo (ex: /produtos/camisetas/azul).</li>
+    <h4><strong>Aqui estão os detalhes que compõe essa parte:</strong></h4>
 
-<li><strong>Identificação de Recursos:</strong> O servidor usa essa parte para decidir qual página exibir ao usuário.</li>
+    <ul>
+      <li>
+        <strong>Estrutura do Caminho:</strong> Define a hierarquia da página ou
+        arquivo (ex: /produtos/camisetas/azul).
+      </li>
 
-<li><strong>Query Strings (?):</strong> Após o caminho, podem vir parâmetros de consulta para enviar informações adicionais ao servidor, começando com um ponto de interrogação (ex: /busca?q=camisa).</li>
+      <li>
+        <strong>Identificação de Recursos:</strong> O servidor usa essa parte
+        para decidir qual página exibir ao usuário.
+      </li>
 
-<li><strong>Âncora(#):</strong>Pode conter um sinal de tralha/hashtag seguido de um identificador para rolar a página diretamente para uma seção específica (ex: /pagina#contato)</li>
+      <li>
+        <strong>Query Strings (?):</strong> Após o caminho, podem vir parâmetros
+        de consulta para enviar informações adicionais ao servidor, começando
+        com um ponto de interrogação (ex: /busca?q=camisa).
+      </li>
 
-<li><strong>Obs:</strong> Se a barra for omitida, o servidor geralmente entende como o diretório raiz (página inicial).</li>
+      <li>
+        <strong>Âncora(#):</strong>Pode conter um sinal de tralha/hashtag
+        seguido de um identificador para rolar a página diretamente para uma
+        seção específica (ex: /pagina#contato)
+      </li>
 
-</ul>
-</body>
+      <li>
+        <strong>Obs:</strong> Se a barra for omitida, o servidor geralmente
+        entende como o diretório raiz (página inicial).
+      </li>
+    </ul>
+  </body>
 </html>
